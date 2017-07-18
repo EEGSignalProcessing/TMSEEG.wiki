@@ -3,5 +3,5 @@ This is a general overview of the operating systems and software versions that h
 | Operating System | Version                   | MATLAB Version | Tester |
 | -------------    |:-------------:            | -----:         | -----  |
 | Windows          | Windows 7 Pro, 64 bit     | 2015b          |@cogsmac|
-| Mac              | OSx                       | 2014b, 2016a   |@cogsmac|
+| Mac              | OSx 10.12.5               | 2014b, 2016a   |@cogsmac|
 
